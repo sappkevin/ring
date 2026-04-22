@@ -18,7 +18,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@eneris/push-receiver": "4.3.0",
+    "@eneris/push-receiver": "github:sappkevin/push-receiver#feat/keepalive-30s",
     "@homebridge/camera-utils": "^3.0.0",
     "colors": "1.4.0",
     "debug": "^4.4.3",
